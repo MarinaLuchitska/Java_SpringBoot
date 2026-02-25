@@ -19,9 +19,9 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 //Дані про автівки зберігаються в масиві. БД не використовується.
 
 @SpringBootApplication
-public class SpringbootDemosApplication {
+public class App {
     public static void main( String[] args )
     {
-        SpringApplication.run(SpringbootDemosApplication.class, args);
+        SpringApplication.run(App.class, args);
     }
 }
