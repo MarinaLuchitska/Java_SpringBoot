@@ -16,7 +16,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 //delete /cars/{id}
 //get cars/power/{value} (знайти всі по потужності)
 //get cars/producer/{value} (знайти всі по виробнику)
-//Дані про автівки зберігаються в масиві. БД не використовується.
+//БД  використовується.
 
 @SpringBootApplication
 public class App {
